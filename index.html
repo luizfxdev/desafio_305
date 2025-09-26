@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Resgate Espacial - Corrija a Trajetória da Nave</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Orbitron:wght@400;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Vídeo de fundo -->
+    <video id="background-video" autoplay muted loop>
+      <source src="assets/background.mp4" type="video/mp4" />
+      Seu navegador não suporta vídeo HTML5.
+    </video>
+
+    <!-- Áudio tema -->
+    <audio id="theme-audio" loop>
+      <source src="assets/theme.mp3" type="audio/mpeg" />
+      Seu navegador não suporta áudio HTML5.
+    </audio>
+
+    <!-- Controles de Áudio -->
+    <div class="audio-controls">
+      <button id="play-audio" class="audio-btn" title="Tocar música">🎵</button>
+      <button id="pause-audio" class="audio-btn" title="Pausar música">⏸️</button>
+    </div>
+
+    <!-- Container principal -->
+    <div class="container">
+      <div class="title">RESGATE ESPACIAL</div>
+
+      <div class="mission-briefing">
+        <h2>Missão: Corrigir Trajetória da Millennium Falcon</h2>
+        <p>Han Solo precisa da sua ajuda para calcular a rota de resgate no sistema Bespin!</p>
+      </div>
+
+      <!-- Seção de entrada -->
+      <div class="input-section">
+        <div class="coordinate-group">
+          <label for="current-x">Posição Atual:</label>
+          <div class="coordinate-inputs">
+            <input type="number" id="current-x" placeholder="X" tabindex="1" />
+            <span class="separator">,</span>
+            <input type="number" id="current-y" placeholder="Y" tabindex="2" />
+          </div>
+        </div>
+
+        <div class="coordinate-group">
+          <label for="target-x">Posição Alvo:</label>
+          <div class="coordinate-inputs">
+            <input type="number" id="target-x" placeholder="X" tabindex="3" />
+            <span class="separator">,</span>
+            <input type="number" id="target-y" placeholder="Y" tabindex="4" />
+          </div>
+        </div>
+      </div>
+
+      <!-- Seção de botões -->
+      <div class="button-section">
+        <button id="corrigir-btn" style="background-color: #d83434" tabindex="5">CORRIGIR TRAJETÓRIA</button>
+        <button id="retornar-btn" style="background-color: #38667f" tabindex="6">RETORNAR À BASE</button>
+      </div>
+
+      <!-- Seção de resultado -->
+      <div id="result-section" class="result-section">
+        <h3>🎯 Análise da Trajetória</h3>
+        <div id="calculation-details" class="calculation-details"></div>
+        <div id="final-result" class="final-result"></div>
+      </div>
+
+      <!-- Exemplos -->
+      <div class="examples-section">
+        <h3>📊 Exemplos de Missão</h3>
+        <div class="example">
+          <strong>Exemplo 1:</strong> Posição Atual: (2,3) → Posição Alvo: (5,1) = <code>SSEEE</code>
+        </div>
+        <div class="example">
+          <strong>Exemplo 2:</strong> Posição Atual: (0,0) → Posição Alvo: (3,4) = <code>NNNNEEE</code>
+        </div>
+        <div class="example">
+          <strong>Exemplo 3:</strong> Posição Atual: (4,6) → Posição Alvo: (1,2) = <code>SSSSSWWW</code>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
