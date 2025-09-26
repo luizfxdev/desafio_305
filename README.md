@@ -12,16 +12,46 @@ Em uma manobra arriscada para evitar meteoros, a Millennium Falcon desviou de su
 Calcular a sequência de comandos de navegação ("Norte", "Sul", "Leste", "Oeste") que a Millennium Falcon precisa executar para ir da posição atual até o destino programado, movendo-se um ponto por vez.
 
 ### 📊 Sistema de Coordenadas
+
+⚠️ **Importante - Correção de Inconsistência:**
+
+O desafio original apresentava uma inconsistência no sistema de coordenadas que contrariava a convenção matemática padrão. Optamos por seguir o **Padrão Cartesiano** para maior clareza e conformidade com as práticas estabelecidas.
+
+#### Descrição Original versus Convenção Padrão
+
+**❌ Original do Desafio:**
+- `N`: Mover para o norte (+X)
+- `S`: Mover para o sul (-X)  
+- `E`: Mover para o leste (+Y)
+- `W`: Mover para o oeste (-Y)
+
+**✅ Padrão Cartesiano (Implementado):**
+- `N`: Mover para o norte (+Y)
+- `S`: Mover para o sul (-Y)
+- `E`: Mover para o leste (+X)
+- `W`: Mover para o oeste (-X)
+
+#### Sistema Implementado
 - **Entrada**: Coordenadas X,Y da posição atual e do destino
-- **Saída**: Sequência de comandos de movimento:
-  - `N` - Norte (+Y)
-  - `S` - Sul (-Y)
-  - `E` - Leste (+X)
-  - `W` - Oeste (-X)
+- **Saída**: Sequência de comandos de movimento seguindo o padrão cartesiano:
+  - `N` - Norte (+Y) - Movimento vertical para cima
+  - `S` - Sul (-Y) - Movimento vertical para baixo
+  - `E` - Leste (+X) - Movimento horizontal para direita
+  - `W` - Oeste (-X) - Movimento horizontal para esquerda
+
+#### Justificativa da Correção
+O problema principal na explicação original foi associar "Norte/Sul" ao eixo X e "Leste/Oeste" ao eixo Y, contrariando a convenção matemática padrão, onde:
+- **Eixo X** representa a dimensão horizontal (leste/oeste)
+- **Eixo Y** representa a dimensão vertical (norte/sul)
+
+**Seguimos o Padrão Cartesiano** para garantir consistência com sistemas de coordenadas universalmente aceitos.
 
 ### 💡 Exemplo
 - **Posição Atual**: (2, 3)
 - **Posição Alvo**: (5, 1)
+- **Cálculo**: 
+  - Delta Y: 1-3 = -2 → `SS` (2 movimentos Sul)
+  - Delta X: 5-2 = 3 → `EEE` (3 movimentos Leste)
 - **Resultado**: `SSEEE`
 
 ## 🛠️ Tecnologias Utilizadas
